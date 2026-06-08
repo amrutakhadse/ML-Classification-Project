@@ -1,0 +1,46 @@
+AI Internship Project: Breast Cancer Detection Using Machine Learning
+Project Objective
+
+The goal of this project is to build a machine learning model that can classify breast cancer tumors as malignant (cancerous) or benign (non-cancerous) using medical measurement data.
+
+Dataset
+Total samples: 569
+Features: 30 medical features
+Classes:
+Malignant: 212
+Benign: 357
+Project Workflow
+Data Loading – Imported the breast cancer dataset.
+Data Preprocessing – Standardized features to improve model performance.
+Train-Test Split – Divided data into:
+80% Training Data
+20% Testing Data
+Model Training – Trained two machine learning algorithms:
+Logistic Regression
+Random Forest
+Model Evaluation – Compared models using Accuracy, Precision, Recall, F1-Score, and ROC-AUC.
+Results
+Metric	Logistic Regression	Random Forest
+Accuracy	98.25%	95.61%
+Precision	98.61%	95.89%
+Recall	98.61%	97.22%
+F1-Score	98.61%	96.55%
+ROC-AUC	99.54%	99.37%
+
+The Logistic Regression model achieved the best overall performance, with an accuracy of 98.25% and ROC-AUC of 99.54%.
+
+Important Features
+
+The Random Forest model identified the most influential features for prediction, including:
+
+Worst Area
+Worst Concave Points
+Worst Radius
+Mean Concave Points
+Worst Perimeter
+
+These features contributed the most to distinguishing between malignant and benign tumors.
+
+Conclusion
+
+This project demonstrates how machine learning can assist in early breast cancer detection. After comparing multiple models, Logistic Regression was selected as the recommended model because it delivered the highest predictive performance and ROC-AUC score.

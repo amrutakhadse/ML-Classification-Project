@@ -1,0 +1,79 @@
+python simple_classification.py
+======================================================================
+ML CLASSIFICATION PROJECT - BREAST CANCER DETECTION
+======================================================================
+
+1. Loading Dataset...
+   Dataset Shape: (569, 30)
+   Features: 30
+   Classes: ['malignant' 'benign']
+   Class Distribution: Malignant=212, Benign=357
+
+2. Data Preprocessing...
+   Features standardized
+
+3. Train/Test Split (80-20)...
+   Training samples: 455
+   Testing samples: 114
+
+4. Training Logistic Regression...
+   Logistic Regression trained
+   CV Accuracy: 0.9802 (+/- 0.0256)
+
+5. Training Random Forest...
+   Random Forest trained
+   CV Accuracy: 0.9538 (+/- 0.0469)
+
+6. Model Evaluation
+----------------------------------------------------------------------
+
+Logistic Regression Results:
+   Accuracy:  0.9825
+   Precision: 0.9861
+   Recall:    0.9861
+   F1-Score:  0.9861
+   ROC-AUC:   0.9954
+   Confusion Matrix:
+   [41  1]
+   [ 1 71]
+
+Random Forest Results:
+   Accuracy:  0.9561
+   Precision: 0.9589
+   Recall:    0.9722
+   F1-Score:  0.9655
+   ROC-AUC:   0.9937
+   Confusion Matrix:
+   [39  3]
+   [ 2 70]
+
+7. Final Comparison
+======================================================================
+Metric          Logistic Regression  Random Forest
+----------------------------------------------------------------------
+Accuracy        0.9825               0.9561
+Precision       0.9861               0.9589
+Recall          0.9861               0.9722
+F1-Score        0.9861               0.9655
+ROC-AUC         0.9954               0.9937
+======================================================================
+
+8. Top 10 Important Features (Random Forest):
+   1. worst area: 0.1400
+   2. worst concave points: 0.1295
+   3. worst radius: 0.0977
+   4. mean concave points: 0.0909
+   5. worst perimeter: 0.0722
+   6. mean perimeter: 0.0696
+   6. mean perimeter: 0.0696
+   7. mean radius: 0.0687
+   8. mean concavity: 0.0576
+   9. mean area: 0.0492
+   10. worst concavity: 0.0343
+
+🏆 Recommended Model: Logistic Regression
+   Reason: Higher ROC-AUC score (0.9954)
+
+======================================================================
+PROJECT COMPLETED SUCCESSFULLY
+======================================================================
